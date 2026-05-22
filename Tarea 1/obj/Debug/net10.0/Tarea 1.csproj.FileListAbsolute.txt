@@ -1,0 +1,14 @@
+C:\Users\julian\source\repos\Tarea 1\bin\Debug\net10.0\Tarea 1.exe
+C:\Users\julian\source\repos\Tarea 1\bin\Debug\net10.0\Tarea 1.deps.json
+C:\Users\julian\source\repos\Tarea 1\bin\Debug\net10.0\Tarea 1.runtimeconfig.json
+C:\Users\julian\source\repos\Tarea 1\bin\Debug\net10.0\Tarea 1.dll
+C:\Users\julian\source\repos\Tarea 1\bin\Debug\net10.0\Tarea 1.pdb
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.AssemblyInfoInputs.cache
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.AssemblyInfo.cs
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.csproj.CoreCompileInputs.cache
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.dll
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\refint\Tarea 1.dll
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.pdb
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\Tarea 1.genruntimeconfig.cache
+C:\Users\julian\source\repos\Tarea 1\obj\Debug\net10.0\ref\Tarea 1.dll
